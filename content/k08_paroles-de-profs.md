@@ -175,7 +175,7 @@ cherchent à y transmettre.
 
 ### « Des gradés au club, quelles différences sur le tatami ? », par Paskal
 
-Au CO Sèvres Karaté, plus d'un quart des adhérents porte la ceinture noire,
+Au CO Sèvres Karaté, près d'un quart des adhérents porte la ceinture noire,
 du 1<sup>er</sup> au 6<sup>e</sup> dan. Une richesse rare pour un club de
 cette taille, que détaille la page
 [Le club en chiffres](/club-en-chiffres.html).

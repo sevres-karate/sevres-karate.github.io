@@ -76,8 +76,8 @@ encore de belles années sur le tatami. **Félicitations Pierre, et osu&nbsp;!**
 ---
 
 Ces deux nouveaux 2<sup>e</sup> dan viennent enrichir les rangs des ceintures
-noires du club — elles représentent déjà [plus d'un quart de nos
-adhérents]({filename}/c01_club-en-chiffres.md). Envie de vous lancer, vous
+noires du club — elles représentent déjà [près d'un quart de nos
+adhérents]({filename}/c01_club-en-chiffres-2026-2027.md). Envie de vous lancer, vous
 aussi&nbsp;? Jetez un œil aux [horaires]({filename}/a2024_horaires2024.md) et au
 [guide du débutant]({filename}/k05_debuter-faq.md) : le premier cours d'essai
 est gratuit&nbsp;!

@@ -18,7 +18,10 @@
 
 {% block content %}
 <section id="content" class="body">
-  <article class="{{ article.slug }}">
+  {# « Classe » (métadonnée facultative) : réutilise les styles d'un autre
+     article — ex. les archives « club-en-chiffres-2025-2026 » reprennent
+     ceux de « club-en-chiffres ». #}
+  <article class="{{ article.slug }}{% if article.classe %} {{ article.classe }}{% endif %}">
     <header>
       <h1 class="entry-title">
         <a href="{{ SITEURL }}/{{ article.url }}" rel="bookmark"

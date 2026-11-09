@@ -1,11 +1,14 @@
-Title: Le club en chiffres
+Title: Le club en chiffres - Saison 25/26
 Date: 2026-07-10 01:00
-Modified: 2026-07-26 00:00
+Modified: 2026-11-09 00:00
 Category: Le Club
 Tags: karate, sevres, cos, statistiques, adherents, licencies
-Slug: club-en-chiffres
+Slug: club-en-chiffres-2025-2026
+Classe: club-en-chiffres
 Authors: Sèvres Karaté 92
 Summary: Le CO Sèvres Karaté en chiffres — adhérents, âges, grades et ceintures noires pour la saison 2025-2026
+
+<p class="ckc-legend">Cette page présente la saison 2025-2026. Les chiffres de la saison en cours sont sur la page <a href="{filename}/c01_club-en-chiffres-2026-2027.md">Le club en chiffres - Saison 26/27</a>.</p>
 
 Le CO Sèvres Karaté, c'est **110 licenciés** pour la saison 2025-2026 : des babys de 5 ans aux vétérans de plus de 60 ans, débutants comme ceintures noires jusqu'au 6<sup>e</sup> dan. Voici le portrait du club en quelques chiffres.
 
