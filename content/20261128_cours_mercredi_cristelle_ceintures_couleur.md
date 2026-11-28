@@ -1,11 +1,11 @@
-Title: Mercredi soir avec Cristelle : les ceintures de couleur aux petits soins
+Title: Mercredi soir : Cristelle avec les ceintures de couleur, José et les gradés sur Gojushiho Sho
 Date: 2026-11-28 18:00
-Modified: 2026-11-28 18:00
+Modified: 2026-11-28 19:00
 Category: Actu
 Tags: cours
 Slug: cours-mercredi-25-novembre-2026
 Authors: Sèvres Karaté 92
-Summary: Retour en vidéo sur le cours du mercredi 25 novembre : Cristelle a pris en charge les ceintures de couleur, avec une disponibilité et une attention de tous les instants pour corriger les détails et nous faire progresser.
+Summary: Retour en vidéo sur le cours du mercredi 25 novembre : Cristelle a pris en charge les ceintures de couleur, avec une disponibilité et une attention de tous les instants pour corriger les détails et nous faire progresser. Au même moment, dans la même salle, José faisait travailler les gradés autour du kata Gojushiho Sho.
 
 **Mercredi 25 novembre**, sur le tatami du gymnase des Cent-Gardes,
 [Cristelle](/cristelle-lauvergnat.html) a pris en charge le groupe des
@@ -38,6 +38,28 @@ Pour des ceintures de couleur, c'est précieux : on repart du cours en sachant
 **exactement quoi travailler**, et avec la sensation d'avoir vraiment avancé.
 
 **Merci Cristelle** pour ton temps, ton exigence et ton attention !
+
+<div style="margin-top: 40px;"></div>
+
+## Pendant ce temps, de l'autre côté du tatami : José et Gojushiho Sho
+
+Le même soir, en parallèle et **dans la même salle**,
+[José](/jose-da-silva.html) faisait cours aux **gradés**. Au programme, un
+monument : **Gojushiho Sho**, l'un des [katas supérieurs](/katas.html) du
+shotokan, frère jumeau de Gojushiho Dai que certains avaient découvert avec lui
+lors du [stage de pré-rentrée](/stage-pre-rentree-2026-jour-1.html).
+
+Gojushiho, ce sont **« cinquante-quatre pas »** : un kata long, tout en mains
+ouvertes, en changements de rythme et en subtilités, de ceux que l'on met des
+années à apprivoiser. Exactement le genre de travail que José affectionne :
+**décomposer, expliquer, faire répéter**, jusqu'à ce que chaque séquence
+prenne son sens.
+
+Deux groupes, deux niveaux, deux professeurs, **un seul tatami** : c'est aussi
+cela, le mercredi soir au club. Pendant que les ceintures de couleur
+consolident leurs bases avec Cristelle, les gradés poussent plus loin avec
+José, et chacun, en levant les yeux, aperçoit ce qui l'attend... ou se
+souvient d'où il vient. **Merci José !**
 
 <div style="margin-top: 40px;"></div>
 
