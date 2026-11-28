@@ -12,8 +12,8 @@ Summary: Retour en vidéo sur le cours du mercredi 25 novembre : Cristelle a pri
 **ceintures de couleur**. Une minute d'images pour vous donner un aperçu de la
 séance :
 
-<div class="video-wrapper video-facade" style="margin-bottom: 1.6em;" data-embed="ZevGPwRl7rE?rel=0&amp;modestbranding=1" data-title="Le cours des ceintures de couleur avec Cristelle">
-<img src="https://i.ytimg.com/vi/ZevGPwRl7rE/maxresdefault.jpg" alt="Deux ceintures bleues travaillent en binôme sur le tatami pendant le cours de Cristelle" loading="lazy">
+<div class="video-wrapper video-facade" style="margin-bottom: 1.6em;" data-embed="xbS-BeKjI-g?rel=0&amp;modestbranding=1" data-title="Le cours des ceintures de couleur avec Cristelle">
+<img src="https://i.ytimg.com/vi/xbS-BeKjI-g/maxresdefault.jpg" alt="Cristelle corrige un binôme, ceinture marron et ceinture verte, pendant le cours" loading="lazy">
 <button type="button" class="video-play" aria-label="Lire la vidéo : le cours des ceintures de couleur avec Cristelle"></button>
 </div>
 
