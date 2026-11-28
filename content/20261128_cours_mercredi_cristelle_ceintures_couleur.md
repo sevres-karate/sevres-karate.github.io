@@ -1,11 +1,11 @@
 Title: Mercredi soir : Cristelle avec les ceintures de couleur, José et les gradés sur Gojushiho Sho
 Date: 2026-11-28 18:00
-Modified: 2026-11-28 19:00
+Modified: 2026-11-28 19:30
 Category: Actu
 Tags: cours
 Slug: cours-mercredi-25-novembre-2026
 Authors: Sèvres Karaté 92
-Summary: Retour en vidéo sur le cours du mercredi 25 novembre : Cristelle a pris en charge les ceintures de couleur, avec une disponibilité et une attention de tous les instants pour corriger les détails et nous faire progresser. Au même moment, dans la même salle, José faisait travailler les gradés autour du kata Gojushiho Sho.
+Summary: Retour en vidéos sur le cours du mercredi 25 novembre : Cristelle a pris en charge les ceintures de couleur, avec une disponibilité et une attention de tous les instants pour corriger les détails et nous faire progresser. Au même moment, dans la même salle, José faisait travailler les gradés autour du kata Gojushiho Sho.
 
 **Mercredi 25 novembre**, sur le tatami du gymnase des Cent-Gardes,
 [Cristelle](/cristelle-lauvergnat.html) a pris en charge le groupe des
@@ -48,6 +48,14 @@ Le même soir, en parallèle et **dans la même salle**,
 monument : **Gojushiho Sho**, l'un des [katas supérieurs](/katas.html) du
 shotokan, frère jumeau de Gojushiho Dai que certains avaient découvert avec lui
 lors du [stage de pré-rentrée](/stage-pre-rentree-2026-jour-1.html).
+
+Là aussi, une minute d'images, entre le kata et ses **applications avec
+partenaire** :
+
+<div class="video-wrapper video-facade" style="margin-bottom: 1.6em;" data-embed="CV6bduERQek?rel=0&amp;modestbranding=1" data-title="Réflexions sur Gojushiho Sho, avec José">
+<img src="https://i.ytimg.com/vi/CV6bduERQek/maxresdefault.jpg" alt="Démonstration à deux d'une application du kata Gojushiho Sho : contrôle du partenaire" loading="lazy">
+<button type="button" class="video-play" aria-label="Lire la vidéo : réflexions sur Gojushiho Sho, avec José"></button>
+</div>
 
 Gojushiho, ce sont **« cinquante-quatre pas »** : un kata long, tout en mains
 ouvertes, en changements de rythme et en subtilités, de ceux que l'on met des
