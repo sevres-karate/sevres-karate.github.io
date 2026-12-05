@@ -1,13 +1,13 @@
 Title: Jose Da Silva
 Date: 2024-09-01 00:03
-Modified: 2026-09-04 00:00
+Modified: 2026-12-05 19:30
 Category: Instructeurs
 Tags: karate, sevres, cos, instructeurs, dasilva
 Slug: jose-da-silva
 Authors: Sèvres Karaté 92
 Summary: Présentation de José Da Silva, instructeur au COS Karaté
 
-# José Da Silva Castro — 5e DAN FFK, Brevet d'État, 1er DAN Kendo
+# José Da Silva Castro — 6e DAN FFK, Brevet d'État, 1er DAN Kendo
 
 <figure class="fiche-large fiche-large-portrait">
   <img src="/images/jose_2026_01.jpg" alt="José Da Silva en garde, les deux poings levés">
@@ -27,7 +27,7 @@ José a poussé la porte du CO Sèvres Karaté en **septembre 1986, à 16 ans**.
 
 <div class="fiche-duo photo-gauche">
   <div class="fiche-duo-texte">
-    <p>Ce parcours l'a mené à un <strong>niveau technique rare</strong>. Le 5e DAN FFK ne s'obtient pas au temps passé : il sanctionne une <strong>maîtrise complète du kihon, des kata supérieurs et du kumité</strong>, évaluée par un <strong>jury national</strong>.</p>
+    <p>Ce parcours l'a mené à un <strong>niveau technique rare</strong>. Le 6e DAN FFK, décroché en décembre 2026, ne s'obtient pas au temps passé : il sanctionne une <strong>maîtrise complète du kihon, des kata supérieurs et du kumité</strong>, évaluée par un <strong>jury national</strong>.</p>
     <p>José possède cette maîtrise et, surtout, <strong>il sait la décomposer</strong> — expliquer pourquoi une hanche tourne à tel moment, pourquoi un appui se place ainsi. C'est cette précision qu'il transmet, <strong>du premier cours de débutant jusqu'à la préparation des ceintures noires</strong>.</p>
   </div>
   <div class="fiche-duo-media">

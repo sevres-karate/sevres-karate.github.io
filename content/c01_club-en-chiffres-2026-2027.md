@@ -1,5 +1,6 @@
 Title: Le club en chiffres - Saison 26/27
 Date: 2026-11-09 01:00
+Modified: 2026-12-05 19:30
 Category: Le Club
 Tags: karate, sevres, cos, statistiques, adherents, licencies
 Slug: club-en-chiffres
@@ -101,16 +102,16 @@ Du blanc des débutants au noir des gradés, tous les niveaux s'entraînent au c
 
 <p class="ckc-highlight"><strong>Près d'un quart des adhérents porte la ceinture noire</strong> — 29 gradés du 1<sup>er</sup> au 6<sup>e</sup> dan, une richesse technique rare pour un club de cette taille.</p>
 
-<div class="ckc-chart" role="img" aria-label="Ceintures noires par dan : 1er dan 10, 2e dan 5, 3e dan 5, 4e dan 4, 5e dan 3, 6e dan 2">
+<div class="ckc-chart" role="img" aria-label="Ceintures noires par dan : 1er dan 10, 2e dan 5, 3e dan 5, 4e dan 4, 5e dan 2, 6e dan 3">
 <div class="ckc-row"><span class="ckc-row-label">1<sup>er</sup> dan</span><div class="ckc-track"><div class="ckc-bar ckc-b-noire" style="width:100%"></div></div><span class="ckc-val">10</span></div>
 <div class="ckc-row"><span class="ckc-row-label">2<sup>e</sup> dan</span><div class="ckc-track"><div class="ckc-bar ckc-b-noire" style="width:50.0%"></div></div><span class="ckc-val">5</span></div>
 <div class="ckc-row"><span class="ckc-row-label">3<sup>e</sup> dan</span><div class="ckc-track"><div class="ckc-bar ckc-b-noire" style="width:50.0%"></div></div><span class="ckc-val">5</span></div>
 <div class="ckc-row"><span class="ckc-row-label">4<sup>e</sup> dan</span><div class="ckc-track"><div class="ckc-bar ckc-b-noire" style="width:40.0%"></div></div><span class="ckc-val">4</span></div>
-<div class="ckc-row"><span class="ckc-row-label">5<sup>e</sup> dan</span><div class="ckc-track"><div class="ckc-bar ckc-b-noire" style="width:30.0%"></div></div><span class="ckc-val">3</span></div>
-<div class="ckc-row"><span class="ckc-row-label">6<sup>e</sup> dan</span><div class="ckc-track"><div class="ckc-bar ckc-b-noire" style="width:20.0%"></div></div><span class="ckc-val">2</span></div>
+<div class="ckc-row"><span class="ckc-row-label">5<sup>e</sup> dan</span><div class="ckc-track"><div class="ckc-bar ckc-b-noire" style="width:20.0%"></div></div><span class="ckc-val">2</span></div>
+<div class="ckc-row"><span class="ckc-row-label">6<sup>e</sup> dan</span><div class="ckc-track"><div class="ckc-bar ckc-b-noire" style="width:30.0%"></div></div><span class="ckc-val">3</span></div>
 </div>
 
-<p class="ckc-evol"><span class="ckc-evol-tag">Par rapport à 2025-2026</span> Toujours 29 ceintures noires, comme la saison dernière. Le club ayant grandi, leur part passe de 27&nbsp;% à 24&nbsp;% des adhérents. Côté dans, un 2<sup>e</sup> dan de plus (5 contre 4) et un 1<sup>er</sup> dan de moins (10 contre 11).</p>
+<p class="ckc-evol"><span class="ckc-evol-tag">Par rapport à 2025-2026</span> Toujours 29 ceintures noires, comme la saison dernière. Le club ayant grandi, leur part passe de 27&nbsp;% à 24&nbsp;% des adhérents. Côté dans, un 2<sup>e</sup> dan de plus (5 contre 4) et un 1<sup>er</sup> dan de moins (10 contre 11). Et depuis le 4 décembre 2026, <a href="/jose-6e-dan-decembre-2026.html">José a obtenu son 6<sup>e</sup> dan</a>&nbsp;: le club compte désormais <strong>trois 6<sup>e</sup> dan</strong>.</p>
 
 ## Un club fidèle
 
