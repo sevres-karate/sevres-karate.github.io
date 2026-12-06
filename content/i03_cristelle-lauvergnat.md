@@ -13,7 +13,7 @@ Summary: Présentation de Cristelle Lauvergnat, instructrice au COS Karaté
   <img src="/images/cristelle_2026_01.jpg" alt="Cristelle Lauvergnat exécutant un blocage haut">
 </figure>
 
-Cristelle est une **pure enfant du club** : elle a poussé la porte du CO Sèvres Karaté en **1993, à 12 ans**, formée par **Pascal Lescouët** et **José Castro Da Silva**. **Plus de trente ans de pratique** plus tard, elle y transmet à son tour ce qu'elle y a reçu.
+Cristelle est une **pure enfant du club** : elle a poussé la porte du CO Sèvres Karaté en **1993, à 12 ans**, formée par **Paskal Lescouët** et **José Castro Da Silva**. **Plus de trente ans de pratique** plus tard, elle y transmet à son tour ce qu'elle y a reçu.
 
 <div class="fiche-duo">
   <div class="fiche-duo-texte">

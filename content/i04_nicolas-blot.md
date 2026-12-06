@@ -13,7 +13,7 @@ Summary: Présentation de Nicolas Blot, instructeur au COS Karaté
   <img src="/images/nicolas_2026_03.jpg" alt="Nicolas Blot en position basse, bras écartés">
 </figure>
 
-Nicolas est lui aussi un **pur produit du club** : il monte sur le tatami du CO Sèvres en **1989, à 10 ans**, formé par **Pascal Lescouët** et **José Castro Da Silva**. Il sera le **premier élève entièrement formé par eux à décrocher son 1er DAN**, en **1997** — une filiation qui dit beaucoup de la continuité pédagogique du club.
+Nicolas est lui aussi un **pur produit du club** : il monte sur le tatami du CO Sèvres en **1989, à 10 ans**, formé par **Paskal Lescouët** et **José Castro Da Silva**. Il sera le **premier élève entièrement formé par eux à décrocher son 1er DAN**, en **1997** — une filiation qui dit beaucoup de la continuité pédagogique du club.
 
 <div class="fiche-duo">
   <div class="fiche-duo-texte">

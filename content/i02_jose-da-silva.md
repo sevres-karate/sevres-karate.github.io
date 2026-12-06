@@ -13,7 +13,7 @@ Summary: Présentation de José Da Silva, instructeur au COS Karaté
   <img src="/images/jose_2026_01.jpg" alt="José Da Silva en garde, les deux poings levés">
 </figure>
 
-José a poussé la porte du CO Sèvres Karaté en **septembre 1986, à 16 ans**. **Quarante ans plus tard**, il est toujours là — fidèle au club et à **Pascal**, son sempaï, depuis le premier jour. C'est peu de dire qu'il connaît la maison : **il l'a construite**.
+José a poussé la porte du CO Sèvres Karaté en **septembre 1986, à 16 ans**. **Quarante ans plus tard**, il est toujours là — fidèle au club et à **Paskal**, son sempaï, depuis le premier jour. C'est peu de dire qu'il connaît la maison : **il l'a construite**.
 
 <div class="fiche-duo">
   <div class="fiche-duo-texte">
@@ -37,8 +37,8 @@ José a poussé la porte du CO Sèvres Karaté en **septembre 1986, à 16 ans**.
 
 <div class="fiche-duo">
   <div class="fiche-duo-texte">
-    <p><strong>Un enseignant, pas seulement un pratiquant.</strong> José commence à enseigner avec Pascal <strong>dès 1989</strong>, en <strong>créant la section enfants</strong> du club — celle-là même qui a produit de nombreux résultats en compétition et forgé des générations de ceintures noires, dont les plus anciens sont aujourd'hui <strong>5e DAN</strong>.</p>
-    <p>Il obtient son <strong>1er DAN la même année, à 19 ans</strong>, puis son <strong>Brevet d'État en 1996</strong>. <strong>Depuis 1995</strong>, il assure avec Pascal la <strong>totalité de l'enseignement du club</strong> : <strong>plus de trente ans</strong> à faire progresser des débutants, des enfants, des compétiteurs et des ceintures noires.</p>
+    <p><strong>Un enseignant, pas seulement un pratiquant.</strong> José commence à enseigner avec Paskal <strong>dès 1989</strong>, en <strong>créant la section enfants</strong> du club — celle-là même qui a produit de nombreux résultats en compétition et forgé des générations de ceintures noires, dont les plus anciens sont aujourd'hui <strong>5e DAN</strong>.</p>
+    <p>Il obtient son <strong>1er DAN la même année, à 19 ans</strong>, puis son <strong>Brevet d'État en 1996</strong>. <strong>Depuis 1995</strong>, il assure avec Paskal la <strong>totalité de l'enseignement du club</strong> : <strong>plus de trente ans</strong> à faire progresser des débutants, des enfants, des compétiteurs et des ceintures noires.</p>
   </div>
   <div class="fiche-duo-media">
     <img src="/images/jose_2026_03.jpg" alt="José Da Silva, main haute, en préparation de technique" loading="lazy">
