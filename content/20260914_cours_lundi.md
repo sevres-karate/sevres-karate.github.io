@@ -5,7 +5,7 @@ Category: Actu
 Tags: club
 Slug: cours-lundi-14-septembre-2026
 Authors: Sèvres Karaté 92
-Summary: Retour en images sur le cours adultes du lundi 14 septembre : un parquet bien rempli, tous les grades du débutant au 6e dan, Pascal au milieu des rangs... et beaucoup de sourires.
+Summary: Retour en images sur le cours adultes du lundi 14 septembre : un parquet bien rempli, tous les grades du débutant au 6e dan, Paskal au milieu des rangs... et beaucoup de sourires.
 
 <div style="text-align: center; margin-bottom: 1.6rem;">
   <img src="/images/cours20260914_10.jpg" alt="Le groupe aligné en oi-zuki pendant le kihon" style="max-width: 100%; height: auto; border-radius: 6px;">
@@ -44,16 +44,16 @@ progresser, quel que soit le grade noué autour de la taille.
 
 <div style="margin-top: 40px;"></div>
 
-## Pascal dans les rangs... et à la correction
+## Paskal dans les rangs... et à la correction
 
-[Pascal](/pascal-lescouet.html), notre professeur, ne se contente pas de donner
+[Paskal](/pascal-lescouet.html), notre professeur, ne se contente pas de donner
 le cours depuis le bord du tatami : **il est dans les rangs et travaille au
 milieu de nous**, en kihon comme en kumite. Mais il passe aussi de binôme en
 binôme pour **corriger la posture et le geste** : un bassin à replacer, une
 hanche à engager, un poing à aligner. Un mot, une démonstration, et on repart.
 
 <div style="text-align: center;">
-  <img src="/images/cours20260914_08.jpg" alt="Pascal observe et corrige un binôme pendant le travail du kumite" style="max-width: 100%; height: auto; border-radius: 6px;">
+  <img src="/images/cours20260914_08.jpg" alt="Paskal observe et corrige un binôme pendant le travail du kumite" style="max-width: 100%; height: auto; border-radius: 6px;">
 </div>
 
 <div style="text-align: center; margin-top: 12px;">
@@ -73,7 +73,7 @@ cette ambiance-là qu'on revient chaque lundi.
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; align-items: start; margin-top: 12px;">
-  <img src="/images/cours20260914_09.jpg" alt="Pascal travaille le kumite avec une ceinture marron au milieu du groupe" style="width: 100%; height: auto; border-radius: 6px;">
+  <img src="/images/cours20260914_09.jpg" alt="Paskal travaille le kumite avec une ceinture marron au milieu du groupe" style="width: 100%; height: auto; border-radius: 6px;">
   <img src="/images/cours20260914_03.jpg" alt="Travail du kumite en binômes dans la bonne humeur" style="width: 100%; height: auto; border-radius: 6px;">
 </div>
 

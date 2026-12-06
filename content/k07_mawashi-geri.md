@@ -4,11 +4,11 @@ Category: Karaté
 Tags: karate, sevres, cos, mawashi-geri, technique
 Slug: mawashi-geri
 Authors: Sèvres Karaté 92
-Summary: Pascal reprend le mawashi geri devant le groupe : trois consignes, répétées à chaque passage, qui changent tout avant même de parler de puissance
+Summary: Paskal reprend le mawashi geri devant le groupe : trois consignes, répétées à chaque passage, qui changent tout avant même de parler de puissance
 
 # Mawashi geri
 
-Pascal a repris le mawashi geri devant le groupe. Trois consignes, répétées à
+Paskal a repris le mawashi geri devant le groupe. Trois consignes, répétées à
 chaque passage, qui changent tout avant même de parler de puissance.
 
 ## Écarter les bras
@@ -38,7 +38,7 @@ posé, équilibré et sur la bonne trajectoire, devient puissant presque sans le
 chercher. La vitesse et la force viennent après, et elles viennent d'elles-mêmes.
 
 <div class="video-wrapper video-native">
-<video controls preload="metadata" playsinline aria-label="Vidéo : Pascal reprend le mawashi geri">
+<video controls preload="metadata" playsinline aria-label="Vidéo : Paskal reprend le mawashi geri">
 <source src="/videos/mawashi-geri-pascal.mp4" type="video/mp4">
 Votre navigateur ne peut pas lire cette vidéo.
 </video>
