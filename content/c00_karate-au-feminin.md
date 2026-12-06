@@ -70,12 +70,31 @@ Ce que nos adhérentes viennent chercher — et trouvent — sur le tatami&nbsp;
 <p>Clémentine est <strong>ceinture noire, 1<sup>er</sup> dan</strong>. Face à la
 caméra, elle raconte son karaté&nbsp;: sa pratique, son parcours au club, et
 surtout <strong>ce que cet art martial lui apporte</strong>.</p>
-<p>Le mieux, c'est encore de l'écouter. D'autres témoignages vous attendent
-dans <a href="{filename}/c02_paroles-de-membres.md">Paroles de membres</a>.</p>
+<p>Le mieux, c'est encore de l'écouter.</p>
 </div>
 <div class="video-wrapper video-facade video-square" data-embed="GFW2hKaRg7Y?rel=0&amp;modestbranding=1" data-title="Clémentine, 1er dan — paroles de membre">
 <img src="/images/web/paroles_clementine.jpg" alt="Clémentine racontant son expérience du karaté" loading="lazy">
 <button type="button" class="video-play" aria-label="Lire la vidéo : le témoignage de Clémentine"></button>
+</div>
+</div>
+
+<div class="pdm-grid">
+<div class="pdm-texte">
+<h2>Neely — ceinture bleue</h2>
+<p>Neely a découvert le karaté <strong>par hasard, pendant ses études</strong>&nbsp;:
+il fallait choisir un sport, il ne restait que celui-là… et elle n'a plus
+arrêté. Aujourd'hui <strong>ceinture bleue</strong>, elle raconte ce qui la
+fait revenir sur le tatami&nbsp;: la cohésion du groupe, l'entraide — et les
+combats, qu'elle adore.</p>
+<p>Ce que le karaté lui apporte&nbsp;? <strong>Plus de calme, de la maîtrise de
+soi et des réflexes</strong> qui servent dans la vie de tous les jours. Son
+conseil à celles qui hésitent&nbsp;: profiter du cours d'essai gratuit.
+D'autres témoignages vous attendent dans
+<a href="{filename}/c02_paroles-de-membres.md">Paroles de membres</a>.</p>
+</div>
+<div class="video-wrapper video-facade video-square" data-embed="ugmpJA3PJUE?rel=0&amp;modestbranding=1" data-title="Neely, ceinture bleue — paroles de membre">
+<img src="/images/web/paroles_neely.jpg" alt="Neely racontant son expérience du karaté" loading="lazy">
+<button type="button" class="video-play" aria-label="Lire la vidéo : le témoignage de Neely"></button>
 </div>
 </div>
 
